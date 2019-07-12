@@ -1,4 +1,3 @@
 Welcome to the UFS_UTILS wiki!
 
-We follow the GitFlow software development process. For details, please see:
-
+For questions, please contact the repository manager, George Gayno, at george.gayno@noaa.gov
